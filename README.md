@@ -10,22 +10,26 @@ cookies, and data stay on infrastructure you control.
 - Website: [veildeck.com](https://veildeck.com)
 - Community: [GitHub Discussions](https://github.com/veildeck/veildeck/discussions)
 
-## Quick start
+## Quick start (coming with the first release)
 
-VeilDeck ships as a container image:
+VeilDeck will ship as a container image. The GHCR image is **not published
+yet**, so it cannot be pulled or run today; the commands below are a preview
+of the flow that becomes available with the first release:
 
 ```text
 ghcr.io/veildeck/veildeck:latest
 ```
 
-With a `docker-compose.yml` that references the image above, start VeilDeck with:
+Once the first release is published, with a `docker-compose.yml` that
+references the image above, you will start VeilDeck with:
 
 ```bash
 docker compose up -d
 ```
 
 See [veildeck.com](https://veildeck.com) for deployment guides and configuration
-details.
+details. This repository contains public examples and templates; the VeilDeck
+product itself is not open source (see License below).
 
 ## MCP tools
 

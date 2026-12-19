@@ -10,21 +10,23 @@
 - 官网：[veildeck.com](https://veildeck.com)
 - 社区：[GitHub Discussions](https://github.com/veildeck/veildeck/discussions)
 
-## 快速开始
+## 快速开始（首个正式版发布后可用）
 
-VeilDeck 以容器镜像形式发布：
+VeilDeck 将以容器镜像形式发布。GHCR 镜像**尚未发布**，现在还不能拉取
+运行；下面的命令仅预览首个正式版发布后的流程：
 
 ```text
 ghcr.io/veildeck/veildeck:latest
 ```
 
-准备好引用上述镜像的 `docker-compose.yml` 后，一条命令启动：
+首个正式版发布后，准备好引用上述镜像的 `docker-compose.yml`，一条命令启动：
 
 ```bash
 docker compose up -d
 ```
 
 部署指南与配置说明见官网 [veildeck.com](https://veildeck.com)。
+本仓库公开的是示例与模板，VeilDeck 产品本身并非开源（见下方许可证）。
 
 ## MCP 工具
 
