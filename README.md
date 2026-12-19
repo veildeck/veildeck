@@ -84,6 +84,10 @@ Questions, ideas, and deployment stories are welcome in
 For bugs and feature requests, please use the
 [issue tracker](https://github.com/veildeck/veildeck/issues).
 
+- Support: [support@veildeck.com](mailto:support@veildeck.com)
+- Security reports: [security@veildeck.com](mailto:security@veildeck.com)
+  (please report vulnerabilities privately by email, not in public issues)
+
 ## License
 
 The templates and examples in this repository are released under the
