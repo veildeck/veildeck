@@ -16,10 +16,12 @@ Authorization: Bearer YOUR_VEILDECK_TOKEN
 
 - Replace `localhost:8080` with your deployment address if VeilDeck runs
   elsewhere. Use HTTPS whenever the endpoint leaves your machine.
-- Replace `YOUR_VEILDECK_TOKEN` with a token issued by your deployment.
+- Replace `YOUR_VEILDECK_TOKEN` with an agent/API token created in your
+  deployment's console, scoped to the profiles the agent may touch.
 - 若 VeilDeck 不在本机，把 `localhost:8080` 换成你的部署地址；端点
   一旦离开本机，务必使用 HTTPS。
-- 把 `YOUR_VEILDECK_TOKEN` 换成你的部署签发的 token。
+- 把 `YOUR_VEILDECK_TOKEN` 换成在你的部署控制台中创建的 Agent/API
+  token，并按 Agent 可访问的环境范围收窄权限。
 
 ## Claude Code
 
