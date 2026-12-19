@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a problem with VeilDeck deployment templates, examples, or docs in this repository
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not include passwords, tokens, cookies,
+        license keys, or other secrets in this issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: VeilDeck version / image tag
+      placeholder: "ghcr.io/veildeck/veildeck:latest"
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Docker / Docker Compose versions, and deployment type.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Paste relevant log excerpts with secrets removed.
+      render: shell
