@@ -80,6 +80,10 @@ VeilDeck 为 AI Agent 提供 27 项 MCP 工具：
 缺陷与功能需求请走
 [Issue](https://github.com/veildeck/veildeck/issues)。
 
+- 支持邮箱：[support@veildeck.com](mailto:support@veildeck.com)
+- 安全报告：[security@veildeck.com](mailto:security@veildeck.com)
+  （漏洞请通过邮件私下报告，不要发到公开 Issue）
+
 ## 许可证
 
 本仓库中的模板与示例以 [MIT License](LICENSE) 发布。VeilDeck 核心引擎为
