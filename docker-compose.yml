@@ -1,0 +1,49 @@
+# VeilDeck — Docker Compose deployment / Docker Compose 部署
+#
+# Quick start / 快速开始:
+#   cp .env.example .env   # then edit .env / 然后编辑 .env
+#   docker compose up -d
+#   Open http://localhost:8080 / 打开 http://localhost:8080
+#
+# The console binds to 127.0.0.1 by default. Put a reverse proxy with TLS
+# in front before exposing it beyond this machine.
+# 控制台默认只绑定 127.0.0.1。如需对外提供访问，请先在前面加带 TLS
+# 的反向代理，不要直接暴露到公网。
+
+services:
+  veildeck:
+    # Official image / 官方镜像
+    image: ghcr.io/veildeck/veildeck:latest
+    container_name: veildeck
+    # Restart after crashes and host reboots / 崩溃或主机重启后自动恢复
+    restart: unless-stopped
+    env_file:
+      # Optional so a first run works before .env exists; copy
+      # .env.example to .env and set a strong ADMIN_PASSWORD.
+      # 可选：没有 .env 也能先启动；正式使用请复制 .env.example
+      # 为 .env 并设置强口令。
+      - path: .env
+        required: false
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # In-container console port / 容器内控制台端口
+      - MANAGER_PORT=${MANAGER_PORT:-8080}
+    ports:
+      # ${BIND_HOST}:${HOST_PORT} on the host -> ${MANAGER_PORT} in container
+      # 宿主机 ${BIND_HOST}:${HOST_PORT} -> 容器 ${MANAGER_PORT}
+      - "${BIND_HOST:-127.0.0.1}:${HOST_PORT:-8080}:${MANAGER_PORT:-8080}"
+    volumes:
+      # Persistent data and browser profiles; back these up.
+      # 持久化数据与浏览器环境目录，请纳入备份。
+      - ./data:/data
+      - ./profiles:/profiles
+    # Browsers need a larger shared-memory segment than Docker's default.
+    # 浏览器需要比 Docker 默认值更大的共享内存。
+    shm_size: 4gb
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
