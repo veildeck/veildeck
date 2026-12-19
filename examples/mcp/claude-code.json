@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "veildeck": {
+      "headers": {
+        "Authorization": "Bearer YOUR_VEILDECK_TOKEN"
+      },
+      "type": "http",
+      "url": "http://localhost:8080/mcp"
+    }
+  }
+}
