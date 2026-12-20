@@ -1,0 +1,11 @@
+{
+  "name": "VeilDeck",
+  "description": "Self-hosted anti-detect browser workstation for AI agents. 27 MCP tools drive isolated browser profiles on your own server.",
+  "homepage": "https://veildeck.com",
+  "repository": "https://github.com/veildeck/veildeck",
+  "license": "MIT (templates and examples in this repository; core engine is commercial closed-source)",
+  "status": "draft, not submitted; the GHCR image is not published yet, submit after the first release",
+  "transport": "http",
+  "endpoint": "http://localhost:8080/mcp",
+  "authentication": "Bearer token created in your own VeilDeck deployment"
+}
