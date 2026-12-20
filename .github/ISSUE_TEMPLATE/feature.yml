@@ -27,3 +27,8 @@ body:
     attributes:
       label: Alternatives considered
       description: Any workarounds or alternatives you have tried.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Docker / Docker Compose versions, and deployment type, if relevant.

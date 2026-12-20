@@ -34,6 +34,11 @@ services:
       # In-container console port / 容器内控制台端口
       - MANAGER_PORT=${MANAGER_PORT:-8080}
       - DATA_DIR=/data
+      # License verification public key; empty = Community tier.
+      # Public key only, never a private key (see .env.example).
+      - VEILDECK_LICENSE_PUBLIC_KEY=${VEILDECK_LICENSE_PUBLIC_KEY:-}
+      # Disk cache limit is a console setting (disk_cache_limit_mb,
+      # default 150 MB per profile, 0 = unlimited), not an env var.
       - PROFILES_ROOT=/profiles
     ports:
       # ${BIND_HOST}:${HOST_PORT} on the host -> ${MANAGER_PORT} in container

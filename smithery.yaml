@@ -1,0 +1,15 @@
+# DRAFT, not submitted. The GHCR image is not published yet;
+# submit after the first release.
+# VeilDeck is a self-hosted service with an HTTP MCP endpoint.
+# It is not a stdio server and has no npx package.
+name: VeilDeck
+description: >-
+  Self-hosted anti-detect browser workstation for AI agents. 27 MCP tools
+  drive isolated browser profiles on your own server.
+homepage: https://veildeck.com
+repository: https://github.com/veildeck/veildeck
+license: MIT (templates and examples; core engine is commercial closed-source)
+transport: http
+endpoint: http://localhost:8080/mcp
+authentication: Bearer token created in your own VeilDeck deployment
+status: draft-not-submitted-image-unpublished
